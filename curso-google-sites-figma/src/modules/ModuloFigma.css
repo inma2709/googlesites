@@ -1,0 +1,602 @@
+/* Estilos específicos para el módulo de Figma */
+
+/* Comparación UI vs UX */
+.ui-ux-comparison {
+  margin: 2rem 0;
+}
+
+.comparison-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 2rem;
+  margin: 2rem 0;
+}
+
+.ui-card,
+.ux-card {
+  background: white;
+  border-radius: 12px;
+  padding: 2rem;
+  border: 2px solid #e9ecef;
+  transition: all 0.3s ease;
+}
+
+.ui-card {
+  border-left: 4px solid #f24e1e;
+}
+
+.ux-card {
+  border-left: 4px solid #0acf83;
+}
+
+.ui-card:hover,
+.ux-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+.card-icon {
+  font-size: 3rem;
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.ui-card h3,
+.ux-card h3 {
+  margin: 0 0 0.5rem 0;
+  color: #2c3e50;
+  font-size: 1.5rem;
+  font-weight: 700;
+  text-align: center;
+}
+
+.ui-card h4,
+.ux-card h4 {
+  margin: 0 0 1.5rem 0;
+  text-align: center;
+  font-size: 1.1rem;
+  font-weight: 600;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+}
+
+.ui-card h4 {
+  background: rgba(242, 78, 30, 0.1);
+  color: #f24e1e;
+}
+
+.ux-card h4 {
+  background: rgba(10, 207, 131, 0.1);
+  color: #0acf83;
+}
+
+.ui-card ul,
+.ux-card ul {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1.5rem 0;
+}
+
+.ui-card li,
+.ux-card li {
+  padding: 0.5rem 0;
+  position: relative;
+  padding-left: 1.5rem;
+}
+
+.ui-card li::before {
+  content: '🎨';
+  position: absolute;
+  left: 0;
+}
+
+.ux-card li::before {
+  content: '🧭';
+  position: absolute;
+  left: 0;
+}
+
+.example-box {
+  background: #f8f9fa;
+  border-radius: 8px;
+  padding: 1rem;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.ui-ux-together {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 2rem;
+  border-radius: 12px;
+  text-align: center;
+  margin-top: 2rem;
+}
+
+.ui-ux-together h4 {
+  margin: 0 0 1rem 0;
+  font-size: 1.3rem;
+  font-weight: 600;
+}
+
+.ui-ux-together p {
+  margin: 0;
+  opacity: 0.9;
+  line-height: 1.6;
+}
+
+/* Principios de diseño */
+.design-principles {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  margin: 2rem 0;
+}
+
+.principle-card {
+  display: flex;
+  gap: 1.5rem;
+  background: white;
+  border: 2px solid #e9ecef;
+  border-radius: 12px;
+  padding: 2rem;
+  transition: all 0.3s ease;
+}
+
+.principle-card:hover {
+  border-color: #667eea;
+  box-shadow: 0 8px 25px rgba(102, 126, 234, 0.15);
+}
+
+.principle-number {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 1.3rem;
+  flex-shrink: 0;
+}
+
+.principle-content {
+  flex: 1;
+}
+
+.principle-content h4 {
+  margin: 0 0 1rem 0;
+  color: #2c3e50;
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+.principle-content p {
+  margin: 0 0 1rem 0;
+  color: #6c757d;
+  line-height: 1.6;
+}
+
+.principle-example {
+  background: #f8f9fa;
+  border-radius: 8px;
+  padding: 1rem;
+  border-left: 4px solid #667eea;
+}
+
+/* Ejemplos específicos de principios */
+.hierarchy-demo h1 {
+  color: #2c3e50 !important;
+  font-weight: 700 !important;
+}
+
+.hierarchy-demo h3 {
+  font-weight: 600 !important;
+}
+
+.hierarchy-demo p {
+  font-weight: 400 !important;
+}
+
+.spacing-demo {
+  display: flex;
+  gap: 2rem;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.bad-spacing {
+  background: #dc3545;
+  color: white;
+  padding: 0.5rem;
+  border-radius: 4px;
+  letter-spacing: -2px;
+}
+
+.good-spacing {
+  background: #28a745;
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  letter-spacing: 1px;
+}
+
+.color-palette {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.color {
+  width: 60px;
+  height: 60px;
+  border-radius: 8px;
+  display: flex;
+  align-items: end;
+  justify-content: center;
+  color: white;
+  font-weight: 600;
+  font-size: 0.7rem;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+  padding: 0.25rem;
+}
+
+.color.primary {
+  background: #667eea;
+}
+
+.color.secondary {
+  background: #764ba2;
+}
+
+.color.accent {
+  background: #ffd700;
+  color: #2c3e50;
+  text-shadow: none;
+}
+
+.color.neutral {
+  background: #f8f9fa;
+  color: #2c3e50;
+  text-shadow: none;
+  border: 1px solid #e9ecef;
+}
+
+.typography-demo {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.heading-font {
+  font-family: 'Georgia', serif;
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #2c3e50;
+}
+
+.body-font {
+  font-family: 'Arial', sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #6c757d;
+}
+
+.consistency-demo {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.consistent-btn {
+  background: #667eea;
+  color: white;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 25px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.consistent-btn:hover {
+  background: #5a67d8;
+  transform: translateY(-2px);
+}
+
+.responsive-demo {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  justify-content: center;
+}
+
+.mobile-first {
+  background: #28a745;
+  color: white;
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+.then-desktop {
+  font-size: 1.2rem;
+  color: #667eea;
+  font-weight: bold;
+}
+
+/* Beneficios de Figma */
+.figma-benefits {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  margin: 2rem 0;
+}
+
+.benefit-category {
+  background: white;
+  border: 2px solid #e9ecef;
+  border-radius: 12px;
+  padding: 2rem;
+  transition: all 0.3s ease;
+}
+
+.benefit-category:hover {
+  border-color: #f24e1e;
+  box-shadow: 0 4px 20px rgba(242, 78, 30, 0.1);
+}
+
+.benefit-category h4 {
+  margin: 0 0 1.5rem 0;
+  color: #f24e1e;
+  font-size: 1.2rem;
+  font-weight: 600;
+  padding-bottom: 1rem;
+  border-bottom: 2px solid #e9ecef;
+}
+
+.benefit-category ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.benefit-category li {
+  padding: 0.75rem 0;
+  position: relative;
+  padding-left: 2rem;
+  border-bottom: 1px solid #f8f9fa;
+}
+
+.benefit-category li:last-child {
+  border-bottom: none;
+}
+
+.benefit-category li::before {
+  content: '✨';
+  position: absolute;
+  left: 0;
+  top: 0.75rem;
+}
+
+.benefit-category strong {
+  color: #2c3e50;
+  font-weight: 600;
+}
+
+/* Proceso de diseño */
+.design-process {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin: 2rem 0;
+}
+
+.process-step {
+  display: flex;
+  gap: 1.5rem;
+  align-items: flex-start;
+  background: white;
+  border: 2px solid #e9ecef;
+  border-radius: 12px;
+  padding: 2rem;
+  transition: all 0.3s ease;
+}
+
+.process-step:hover {
+  border-color: #f24e1e;
+  box-shadow: 0 4px 20px rgba(242, 78, 30, 0.1);
+}
+
+.process-step .step-number {
+  background: linear-gradient(135deg, #f24e1e 0%, #ff6b35 100%);
+  color: white;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 1.3rem;
+  flex-shrink: 0;
+}
+
+.process-step .step-content {
+  flex: 1;
+}
+
+.process-step h4 {
+  margin: 0 0 1rem 0;
+  color: #2c3e50;
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+.process-step p {
+  margin: 0 0 1rem 0;
+  color: #6c757d;
+  line-height: 1.6;
+}
+
+.process-actions {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.action {
+  background: #f24e1e;
+  color: white;
+  padding: 0.25rem 0.75rem;
+  border-radius: 15px;
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+.process-arrow {
+  text-align: center;
+  font-size: 2rem;
+  color: #f24e1e;
+  font-weight: bold;
+  margin: 0.5rem 0;
+}
+
+/* Análisis y ejercicios */
+.analysis-framework {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  margin: 2rem 0;
+}
+
+.analysis-section {
+  background: white;
+  border: 2px solid #e9ecef;
+  border-radius: 12px;
+  padding: 2rem;
+}
+
+.analysis-section h5 {
+  margin: 0 0 1.5rem 0;
+  color: #f24e1e;
+  font-size: 1.1rem;
+  font-weight: 600;
+  padding-bottom: 1rem;
+  border-bottom: 2px solid #e9ecef;
+}
+
+.analysis-questions {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.question {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.question label {
+  font-weight: 500;
+  color: #2c3e50;
+}
+
+.question textarea {
+  width: 100%;
+  padding: 1rem;
+  border: 1px solid #e9ecef;
+  border-radius: 8px;
+  min-height: 80px;
+  resize: vertical;
+  font-family: inherit;
+}
+
+.question textarea:focus {
+  border-color: #f24e1e;
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(242, 78, 30, 0.1);
+}
+
+.options {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+}
+
+.options label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: 400;
+}
+
+.options label:hover {
+  background: #f8f9fa;
+}
+
+.options input[type="radio"] {
+  margin: 0;
+}
+
+/* Responsive para módulo Figma */
+@media (max-width: 768px) {
+  .comparison-cards {
+    grid-template-columns: 1fr;
+  }
+  
+  .principle-card {
+    flex-direction: column;
+    text-align: center;
+    gap: 1rem;
+  }
+  
+  .spacing-demo {
+    flex-direction: column;
+    gap: 1rem;
+  }
+  
+  .color-palette {
+    justify-content: center;
+  }
+  
+  .consistency-demo {
+    justify-content: center;
+  }
+  
+  .responsive-demo {
+    flex-direction: column;
+    text-align: center;
+    gap: 0.5rem;
+  }
+  
+  .then-desktop {
+    transform: rotate(90deg);
+  }
+  
+  .figma-benefits {
+    grid-template-columns: 1fr;
+  }
+  
+  .process-step {
+    flex-direction: column;
+    text-align: center;
+    gap: 1rem;
+  }
+  
+  .analysis-framework {
+    gap: 1rem;
+  }
+  
+  .analysis-section {
+    padding: 1.5rem;
+  }
+}
