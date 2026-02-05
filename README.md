@@ -1,32 +1,99 @@
-# 🌐 Curso Completo: Google Sites + Figma
+# 🚀 ¡Tu Primer Sitio Web en Solo 4 Horas!
+### Curso Completo: **Google Sites + Figma** para Principiantes
 
-Un curso interactivo desarrollado en React que enseña a crear sitios web desde cero usando Google Sites y luego transformarlos en diseños profesionales con Figma.
+> **¿Sueñas con tener tu propia página web pero crees que necesitas ser programador?** 
+> 
+>  Con este curso aprenderás a crear sitios web espectaculares **SIN ESCRIBIR UNA SOLA LÍNEA DE CÓDIGO** 🎉
 
-## 📚 Contenido del Curso
+---
 
-### 🎯 Introducción
-- Conceptos básicos y objetivos del curso
-- Ruta de aprendizaje completa
-- Metodología progresiva (Sites → Figma → WordPress)
+## 🎯 **¿Por qué ESTE curso cambiará tu vida digital?**
 
-### 🌐 Módulo 1: Google Sites
-1. **Fundamentos de Sitios Web** (45 min)
-2. **Tu Primera Página** (60 min)
-3. **Estructuración del Contenido** (75 min)
-4. **Optimización y Publicación** (45 min)
+### ✨ **Resultados GARANTIZADOS en tu primera sesión:**
+- 🌐 **Tu primer sitio web funcionando** en menos de 2 horas
+- 🎨 **Diseño profesional** que impresionará a tus clientes
+- 📱 **100% responsive** - se ve perfecto en móvil y computadora
+- 🚀 **Publicado en internet** para que el mundo lo vea
 
-### 🎨 Módulo 2: Figma
-1. **Introducción al Diseño Web** (60 min)
-2. **Recreando tu Sitio en Figma** (90 min)
-3. **Mejorando el Diseño** (75 min)
-4. **Prototipado Interactivo** (60 min)
+### 💪 **Sin conocimientos previos necesarios:**
+- ❌ No necesitas saber programación
+- ❌ No necesitas conocimientos técnicos
+- ❌ No necesitas invertir dinero en hosting o dominios
+- ✅ Solo necesitas tu computadora y ganas de aprender
 
-## 🚀 Instalación y Uso
+---
+<p align="center">
+  <img src="public/esquema.png" alt="Flujo de trabajo de Git" width="700">
+</p>
+
+## 🎓 **Tu Ruta de Aprendizaje: De 0 a HÉROE Web**
+
+### 🌟 **FASE 1: Google Sites Mastery** *(4.5 horas)*
+**"De principiante a creador web en un día"**
+
+**🏛️ Lección 1: Fundamentos Web** *(45 min)*
+- Descubre los secretos detrás de cualquier sitio web
+- Entiende cómo Google ve tu página
+- Aprende el vocabulario que usan los profesionales
+
+**🚀 Lección 2: Tu Primera Página** *(60 min)*
+- ¡Crea tu primer sitio web en vivo!
+- Personliza colores, fuentes y diseño
+- Agrega imágenes, videos y contenido que impacte
+
+**🏗️ Lección 3: Estructura Pro** *(75 min)*
+- Organiza tu contenido como un profesional
+- Crea navegación intuitiva
+- Diseña páginas que conviertan visitantes en clientes
+
+**📱 Lección 4: Optimización & Lanzamiento** *(45 min)*
+- Optimiza para móviles (¡crucial en 2026!)
+- Publica tu sitio y compártelo con el mundo
+- Tips para aparecer en Google
+
+### 🎨 **FASE 2: Figma Design Excellence** *(4.75 horas)*
+**"Transforma tus ideas en diseños que venden"**
+
+**🎭 Lección 5: Introducción al Diseño** *(60 min)*
+- Principios de diseño que realmente funcionan
+- Colores que venden y tipografías que convierten
+- Errores comunes que debes evitar
+
+**🖥️ Lección 6: Recreando en Figma** *(90 min)*
+- Lleva tu sitio de Google Sites a Figma
+- Aprende las herramientas de los diseñadores profesionales
+- Crea wireframes y mockups impresionantes
+
+**✨ Lección 7: Mejorando el Diseño** *(75 min)*
+- Técnicas avanzadas de composición
+- Efectos visuales que impresionan
+- Optimización para UX/UI
+
+**🎮 Lección 8: Prototipos Interactivos** *(60 min)*
+- Crea prototipos clickeables
+- Simula la experiencia final del usuario
+- Presenta tus ideas como un profesional
+
+---
+
+## 🚀 **¡Empieza AHORA en 2 minutos!**
 
 ```bash
+# Paso 1: Navega al directorio del proyecto
+cd curso-google-sites-figma
+
+# Paso 2: Instala las dependencias
 npm install
+
+# Paso 3: ¡Lanza tu academia web!
 npm run dev
 ```
+
+**🎉 ¡Listo!** Abre tu navegador en `http://localhost:5173/` (o el puerto que te muestre en terminal) y comienza tu transformación digital.
+
+---
+
+## 💎 **¿Qué hace ÚNICO a este curso?**
 
 El curso estará disponible en `http://localhost:5173/`
 
@@ -52,24 +119,35 @@ Proporcionar una base sólida en desarrollo web, desde la creación sin código 
 - 🎯 **Ejercicios Prácticos** - Actividades hands-on en cada módulo
 - 💡 **Tips y Consejos** - Mejores prácticas incluidas
 
-## 📋 Estructura del Proyecto
+## 📋 **Estructura del Proyecto**
 
 ```
-curso-google-sites-figma/
-├── src/
-│   ├── components/          # Componentes reutilizables
-│   │   ├── Header.jsx      # Navegación principal
-│   │   ├── Footer.jsx      # Pie de página
-│   │   └── Navigation.jsx  # Menú de navegación
-│   ├── modules/            # Módulos del curso
-│   │   ├── Introduccion.jsx
-│   │   ├── ModuloGoogleSites.jsx
-│   │   └── ModuloFigma.jsx
-│   ├── assets/             # Recursos multimedia
-│   └── utils/              # Utilidades y helpers
-├── public/                 # Archivos estáticos
-└── README.md              # Este archivo
+curso-google-sites-figma/          # 📁 Directorio principal del curso
+├── index.html                     # 📄 Punto de entrada de la aplicación
+├── package.json                   # 📦 Configuración y dependencias
+├── vite.config.js                 # ⚡ Configuración de Vite
+├── src/                           # 💻 Código fuente de la aplicación
+│   ├── main.jsx                   # 🚀 Punto de entrada React
+│   ├── App.jsx                    # 🏠 Componente principal
+│   ├── components/                # 🧩 Componentes reutilizables
+│   │   ├── Header.jsx            # 🏆 Navegación principal
+│   │   ├── Footer.jsx            # 🦶 Pie de página
+│   │   └── Navigation.jsx        # 📍 Menú de navegación
+│   ├── modules/                   # 📚 Módulos del curso
+│   │   ├── Introduccion.jsx      # 🎯 Introducción al curso
+│   │   ├── ModuloGoogleSites.jsx # 🌐 Lecciones de Google Sites
+│   │   └── ModuloFigma.jsx       # 🎨 Lecciones de Figma
+│   ├── assets/                    # 🖼️ Recursos multimedia
+│   └── utils/                     # 🛠️ Utilidades y helpers
+├── public/                        # 📁 Archivos estáticos
+└── node_modules/                  # 📦 Dependencias instaladas
 ```
+
+### 🎯 **Cómo Navegar el Proyecto:**
+- **`src/main.jsx`** - Aquí comienza todo ⚡
+- **`src/App.jsx`** - La estructura principal de tu curso 🏗️
+- **`src/modules/`** - Cada archivo = una sección completa del curso 📖
+- **`src/components/`** - Piezas reutilizables para mantener el código limpio ♻️
 
 ## 🎓 ¿Para quién es este curso?
 

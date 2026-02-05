@@ -95,7 +95,7 @@ const LeccionFundamentos = () => (
       <h2>🏛️ Lección 1: Fundamentos de sitios web</h2>
       <div className="lesson-meta">
         <span className="duration">⏱️ 45 minutos</span>
-        <span className="level">📊 Nivel: Principiante</span>
+        <span className="level">📊  </span>
       </div>
     </div>
 
@@ -329,7 +329,7 @@ const LeccionPrimeraPagina = () => (
       <h2>🚀 Lección 2: Tu primera página en Google Sites</h2>
       <div className="lesson-meta">
         <span className="duration">⏱️ 60 minutos</span>
-        <span className="level">📊 Nivel: Principiante</span>
+        <span className="level">📊  </span>
       </div>
     </div>
 
@@ -584,7 +584,7 @@ const LeccionEstructuracion = () => (
       <h2>🏗️ Lección 3: Estructuración del contenido</h2>
       <div className="lesson-meta">
         <span className="duration">⏱️ 75 minutos</span>
-        <span className="level">📊 Nivel: Intermedio</span>
+        <span className="level">📊  Intermedio</span>
       </div>
     </div>
 
@@ -911,7 +911,7 @@ const LeccionOptimizacion = () => (
       <h2>📱 Lección 4: Optimización y publicación</h2>
       <div className="lesson-meta">
         <span className="duration">⏱️ 45 minutos</span>
-        <span className="level">📊 Nivel: Intermedio</span>
+        <span className="level">📊  Intermedio</span>
       </div>
     </div>
 
@@ -1299,7 +1299,7 @@ const FundamentosLesson = () => (
       <h2>🏛️ Lección 1: Fundamentos de sitios web</h2>
       <div className="lesson-meta">
         <span className="duration">⏱️ 45 minutos</span>
-        <span className="level">📊 Nivel: Principiante</span>
+        <span className="level">📊  </span>
       </div>
     </div>
 
@@ -1522,7 +1522,7 @@ const PrimeraPaginaLesson = () => (
       <h2>🚀 Lección 2: Tu primera página en Google Sites</h2>
       <div className="lesson-meta">
         <span className="duration">⏱️ 60 minutos</span>
-        <span className="level">📊 Nivel: Principiante</span>
+        <span className="level">📊  </span>
       </div>
     </div>
 
@@ -1766,7 +1766,7 @@ const EstructuraContenidoLesson = () => (
       <h2>🏗️ Lección 3: Estructuración del contenido</h2>
       <div className="lesson-meta">
         <span className="duration">⏱️ 75 minutos</span>
-        <span className="level">📊 Nivel: Intermedio</span>
+        <span className="level">📊  Intermedio</span>
       </div>
     </div>
 
@@ -2082,7 +2082,7 @@ const OptimizacionLesson = () => (
       <h2>📱 Lección 4: Optimización y publicación</h2>
       <div className="lesson-meta">
         <span className="duration">⏱️ 45 minutos</span>
-        <span className="level">📊 Nivel: Intermedio</span>
+        <span className="level">📊  Intermedio</span>
       </div>
     </div>
 
